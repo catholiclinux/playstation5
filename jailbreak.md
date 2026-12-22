@@ -108,8 +108,8 @@ You will see something like this:
 <details> <!-- Start of section 3.2.b -->
 <summary><h4>Step 3.2.b: Windows computer</h4></summary>
 Go to your Downloads folder, find the webkit-autoloader-host exe file and double click it.
-You will see a blue window, alerting you that "Windows protected your PC". There is a small underlined "More info" text. Click it. Once you do, you will see a "Run anyway" button appearing at the bottom of the window. Click the "Run anyway" button.
-Another window, this time from Windows Security, will appear. It will ask you whether to allow access to public and private networks to the webkit autoloader. Click "Allow". Then, you will see a terminal window displaying something like this:
+You will see a blue window, alerting you that <code>Windows protected your PC</code>. There is a small underlined <code>More info</code> text. Click it. Once you do, you will see a <code>Run anyway</code> button appearing at the bottom of the window. Click the <code>Run anyway</code> button.
+Another window, this time from Windows Security, will appear. It will ask you whether to allow access to public and private networks to the webkit autoloader. Click <code>Allow</code>. Then, you will see a terminal window displaying something like this:
 
 
 ```
@@ -195,6 +195,7 @@ webkit-autoloader-host_v0.9.py:35107: DeprecationWarning: ssl.TLSVersion.TLSv1 i
 <summary><h5>Step 5.1.1.1: Shadow Mount plus plugin</h5></summary>
 This plugin allows the PS5 to load external USB drives/sticks.
 Back at your computer: <br/>
+<br/>
 <ul>
   <li>Click <a="https://github.com/drakmor/ShadowMountPlus/releases/latest">here</a>;</li>
   <li>Scroll down to the bottom of the page;</li>
@@ -207,6 +208,7 @@ Back at your computer: <br/>
 <summary><h5>Step 5.1.1.2: Kstuff plugin</h5></summary>
 This plugin allows you to play backup games.
 Back at your computer:<br/>
+<br/>
 <ul>
     <li>Click <a="https://github.com/EchoStretch/kstuff-ng/releases/latest">here</a>;</li>
     <li>Scroll down to the bottom of the page;</li>
@@ -219,6 +221,7 @@ Back at your computer:<br/>
 <summary><h5>Step 5.1.1.3: NanoDNS plugin</h5></summary>
 This plugin allows you to connect the PS5 to the internet, without connecting to Sony's servers. Connecting to internet without this risks you losing the Jailbreak.
 Back at your computer:<br/>
+<br/>
 <ul>
   <li>Click <a href="https://github.com/drakmor/nanoDNS/releases/latest">here</a>;</li>
   <li>Scroll down to the bottom of the page;</li>
@@ -244,7 +247,8 @@ This step only needs to be executed when you want to add new features (i.e. plug
 <details> <!-- Start of section 5.2.1 -->
   <summary><h4>Step 5.2.1: Install plugins</h4></summary>
 <br/>Back to your PS5, follow these steps:
-<br/><ol>
+<br/><br/>
+<ol>
 <li>Plug in the USB drive you prepared at step 5.1;</li>
 <li>Navigate to the <code>Media</code> section of your PS5 home screen;</li>
 <li>Open the <code>WebKit Autoloader</code> application</li>
