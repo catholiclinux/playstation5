@@ -9,7 +9,7 @@
 5. Enter the password of the archive (usually one of: `DLPSGAME.COM`, `WWW.DLPSGAME.COM`, `(DLPSGAME.COM)` or `(WWW.DLPSGAME.COM)`;
 6. Wait for the extraction to complete;
 7. Plug into your computer a SSD drive (not HDD, as it is not fast enough for the PlayStation);
-8. On the root of your SSD drive, create a "homebrew" folder (**must** be all lowercase);
+8. On the root of your SSD drive, create a `homebrew` folder (**must** be all lowercase);
 9. Copy the entire folder named `PPSA12345` (where `12345` corresponds to your game ID and varies game by game) into your homebrew folder of your SSD drive;
 10. Eject/unmount your SSD drive from your computer;
 11. Plug in your SSD drive to your PS5 via USB-C cable (**important**);
