@@ -284,11 +284,13 @@ This step only needs to be executed when you want to add new features (i.e. plug
 
 </details> <!-- End of section 5 -->
 
-# Second time
+# Second time (and after)
 
 <details> <!-- Start of section X -->
 <summary><h2>Step 1: Restoring the jailbreak </h2></summary>
-Follow these steps:<br/>
+<br/>
+Follow these steps:
+<br/><br/>
 <ol>
 <li>On your PS5 homescreen, go to the <code>Media</code> section</li>
 <li>Choose <code>WebKit Autoloader</code> by pressing X</li>
