@@ -1,2 +1,2 @@
-# playstation5
-Cool things about jailbroken PS5s.
+# Playstation5
+This repository offers cool scripts and instructions for your PS5.
