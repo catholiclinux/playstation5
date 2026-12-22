@@ -2,7 +2,7 @@
 
 ## Legal notice: You can ONLY download and play games you have a legal right to ownership. 
 
-1. Go to [DLPSAME](https://dlpsgame.com/category/ps5/) to locate a game you own, such as <code>Astro's Playroom</code> which you have a legal right of ownership since it comes with every PS5;
+1. Go to [DLPSGAME](https://dlpsgame.com/category/ps5/) to locate a game you own, such as <code>Astro's Playroom</code> which you have a legal right of ownership since it comes with every PS5;
 2. Open the links for the newest version (usually at the top);
 3. Download the game;
 4. Use PeaZip ( [Windows](https://peazip.github.io/peazip-64bit.html), [Linux](https://peazip.github.io/peazip-linux.html), [apple](https://peazip.github.io/peazip-macos.html) )  to open the first of the downloaded files (part 1);
