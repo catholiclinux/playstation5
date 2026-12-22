@@ -7,7 +7,7 @@ As it stands, two things are true:
 1. The setup for the jailbreak needs to be executed once;
 2. The jailbreak needs to be restored after each PS5 shutdown/restart. However, if the setup (item 1 of this list) has been done, re-applying the jailbreak is a matter of opening one app at startup and it takes 10 seconds (at most).
 
-For a guide on how to load your backup games, click [here]().
+For a guide on how to load your backup games, click [here](backup-games.md).
 
 # First time
 
