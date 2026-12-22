@@ -107,9 +107,13 @@ You will see something like this:
 
 <details> <!-- Start of section 3.2.b -->
 <summary><h4>Step 3.2.b: Windows computer</h4></summary>
-Go to your Downloads folder, find the webkit-autoloader-host exe file and double click it.
-You will see a blue window, alerting you that <code>Windows protected your PC</code>. There is a small underlined <code>More info</code> text. Click it. Once you do, you will see a <code>Run anyway</code> button appearing at the bottom of the window. Click the <code>Run anyway</code> button.
-Another window, this time from Windows Security, will appear. It will ask you whether to allow access to public and private networks to the webkit autoloader. Click <code>Allow</code>. Then, you will see a terminal window displaying something like this:
+Go to your Downloads folder, find the webkit-autoloader-host exe file and double click it.<br/> <br/>
+You will see a blue window, alerting you that <code>Windows protected your PC</code>. <br/> <br/>
+There is a small underlined <code>More info</code> text; click it. <br/> <br/>
+Once you do, you will see a <code>Run anyway</code> button appearing at the bottom of the window. Click the <code>Run anyway</code> button. <br/> <br/>
+Another window, this time from Windows Security, will appear. <br/> <br/>
+It will ask you whether to allow access to public and private networks to the webkit autoloader.  <br/> <br/>
+Click <code>Allow</code>. Then, you will see a terminal window displaying something like this: <br/> <br/>
 
 
 ```
